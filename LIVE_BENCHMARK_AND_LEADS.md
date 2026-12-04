@@ -1,4 +1,4 @@
-# 🌐 Live Quant & AI Discovery Benchmark (2026-12-04T09:33:18.945Z)
+# 🌐 Live Quant & AI Discovery Benchmark (2026-12-04T09:53:23.400Z)
 
 - **Primary Quant Decision Terminal**: **[https://www.yingzhiliang.space](https://www.yingzhiliang.space)** (Score: **75/100**, JSON-LD: `["Organization","SoftwareApplication","FAQPage"]`, `hasLlmsTxt: true`, [View Verified Report](https://www.wensen.space/r/rp_YJDww-0nQ6Vj))
 - **Instant Trial & Source Code Checkout**: **[https://www.yingzhiliang.space/#pricing](https://www.yingzhiliang.space/#pricing)** (`¥69 / $9.99` 7-Day Trial · `¥899 / $129` TrendMaster Pine v5 + Python Source Code · `¥2499 / $349` CCXT Funding-Rate Arbitrage Scanner)
@@ -8,6 +8,7 @@
 
 | Launch Title | Domain | `/llms.txt` | JSON-LD Schema | Founder Contact | Live Audit Report |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| Show HN: Semantic Function Diffs and Voice Chat  | `https://rex.mindmeld360.com` | ❌ Missing | ❌ Missing | you@domain.com | [Live Report →](https://www.wensen.space/) |
 | Show HN: Find or Create Quick Elf Ideas for Toni | `https://www.quickelfideas.com` | ❌ Missing | ❌ Missing | support@quickelfideas.com | [Live Report →](https://www.wensen.space/) |
 | Show HN: Rent Raspberry Pi 5 and Intel N150 syst | `https://inferencejungle.com` | ❌ Missing | ❌ Missing | HN: SaitBorlak | [Live Report →](https://www.wensen.space/) |
 | Show HN: CarGame.Club | `https://cargame.club` | ✅ | ❌ Missing | HN: wfme | [Live Report →](https://www.wensen.space/) |
@@ -15,4 +16,3 @@
 | Show HN: NiceScribe – Word-synced audio/video tr | `https://nicescribe.com` | ✅ | ✅ | support@nicescribe.com | [Live Report →](https://www.wensen.space/) |
 | Show HN: 7 years from "Yelp for sales" to a busi | `https://bizzit.ai` | ✅ | ✅ | hey@bizzit.ai | [Live Report →](https://www.wensen.space/) |
 | Show HN: Turn your iCloud photos into videos and | `https://smarchone.github.io` | ❌ Missing | ❌ Missing | HN: smarch27 | [Live Report →](https://www.wensen.space/) |
-| Show HN: AI Model Calendar – Official deprecatio | `https://aimodelcalendar.com` | ✅ | ✅ | hello@aimodelcalendar.com | [Live Report →](https://www.wensen.space/) |
