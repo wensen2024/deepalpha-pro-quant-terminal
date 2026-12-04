@@ -1,4 +1,4 @@
-# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-04T17:18:05.802Z)
+# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-04T18:18:05.829Z)
 
 > **Live Decision Terminal**: **[https://www.yingzhiliang.space](https://www.yingzhiliang.space)**  
 > **Fast-Cash Storefront (Alipay ¥69~¥899 / On-Chain USDT)**: **[https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html](https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html)**
@@ -11,8 +11,8 @@
 ## 2. Hourly Audited Prospects (Direct Outreach Links)
 | Project | Website | AI Citation Score | Contact | Live Shareable Audit Report |
 | :--- | :--- | :--- | :--- | :--- |
-| Show HN: Find every host that Chrome's P-256 CA di | `https://sslboard.com` | **55/100** | `contact@sslboard.com` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: YourAITimelines: AI and math timelines vs | `https://youraitimelines.com` | **55/100** | `HN: ap11071` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: My little VHS digitization project that t | `https://tapesplit.org` | **55/100** | `HN: installer` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: Are we post-quantum? Check your site's TL | `https://arewepostquantum.com` | **55/100** | `HN: matanyall` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: Mechy | `https://twitter.com` | **55/100** | `HN: FabianArevalo` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Komu Forum – WebRTC rooms with 48kHz audi | `https://komu-forum.vercel.app` | **55/100** | `komumech@gmail.com` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: WikiTown: Explore Wikipedia by wandering  | `https://wikitown.info` | **55/100** | `HN: g1eb` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: iFloat – Picture-in-picture for any part  | `https://ifloat.app` | **55/100** | `HN: coyzjt` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: AI News Daily – What shipped in AI today. | `https://ai.bl0ggers.com` | **55/100** | `HN: Panoramic3610` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: QED Codex – index of human and AI informa | `https://qedcodex.org` | **55/100** | `HN: dial481` | [View Audit & Fix →](https://www.wensen.space) |
