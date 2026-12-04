@@ -1,4 +1,4 @@
-# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-04T18:18:05.829Z)
+# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-04T19:18:05.857Z)
 
 > **Live Decision Terminal**: **[https://www.yingzhiliang.space](https://www.yingzhiliang.space)**  
 > **Fast-Cash Storefront (Alipay ¥69~¥899 / On-Chain USDT)**: **[https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html](https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html)**
@@ -11,8 +11,8 @@
 ## 2. Hourly Audited Prospects (Direct Outreach Links)
 | Project | Website | AI Citation Score | Contact | Live Shareable Audit Report |
 | :--- | :--- | :--- | :--- | :--- |
-| Show HN: Komu Forum – WebRTC rooms with 48kHz audi | `https://komu-forum.vercel.app` | **55/100** | `komumech@gmail.com` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: WikiTown: Explore Wikipedia by wandering  | `https://wikitown.info` | **55/100** | `HN: g1eb` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: iFloat – Picture-in-picture for any part  | `https://ifloat.app` | **55/100** | `HN: coyzjt` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: AI News Daily – What shipped in AI today. | `https://ai.bl0ggers.com` | **55/100** | `HN: Panoramic3610` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: QED Codex – index of human and AI informa | `https://qedcodex.org` | **55/100** | `HN: dial481` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: My attempt to make legible the emotion of | `https://endwork.ai` | **55/100** | `HN: endworkai` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Product Story Testsuite – Which language  | `https://product-story-testsuite.wasmer.app` | **55/100** | `l.kinde94@outlook.com` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Kyper – Logic puzzles with proven answers | `https://playkyper.com` | **55/100** | `HN: sntedo` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Kithland – a creature-collecting RPG you  | `https://play.kithland.com` | **55/100** | `HN: alepacheco-dev` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Free party games in the browser, phone an | `https://joinme.games` | **55/100** | `support@joinme.games` | [View Audit & Fix →](https://www.wensen.space) |
