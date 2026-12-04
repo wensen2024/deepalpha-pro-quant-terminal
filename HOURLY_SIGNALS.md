@@ -1,4 +1,4 @@
-# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-04T19:18:05.857Z)
+# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-04T20:18:05.885Z)
 
 > **Live Decision Terminal**: **[https://www.yingzhiliang.space](https://www.yingzhiliang.space)**  
 > **Fast-Cash Storefront (Alipay ¥69~¥899 / On-Chain USDT)**: **[https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html](https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html)**
@@ -11,8 +11,8 @@
 ## 2. Hourly Audited Prospects (Direct Outreach Links)
 | Project | Website | AI Citation Score | Contact | Live Shareable Audit Report |
 | :--- | :--- | :--- | :--- | :--- |
-| Show HN: My attempt to make legible the emotion of | `https://endwork.ai` | **55/100** | `HN: endworkai` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: Product Story Testsuite – Which language  | `https://product-story-testsuite.wasmer.app` | **55/100** | `l.kinde94@outlook.com` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: Kyper – Logic puzzles with proven answers | `https://playkyper.com` | **55/100** | `HN: sntedo` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: Kithland – a creature-collecting RPG you  | `https://play.kithland.com` | **55/100** | `HN: alepacheco-dev` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: Free party games in the browser, phone an | `https://joinme.games` | **55/100** | `support@joinme.games` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: MacBlaze: Edit big cloud files on your Ma | `https://macblaze.space` | **55/100** | `hello@macblaze.space` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Tempera – Piano Tuner | `https://apps.apple.com` | **55/100** | `HN: hgayan_mercury` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Can AI agents secretly play chess? | `https://infotheorylab.github.io` | **55/100** | `HN: spallego` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: GhostNote – secure anonymous feedback mes | `https://ghostnote.labwork.workers.dev` | **55/100** | `HN: jittojoseph` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Plastic disk force chain simulator | `https://forcechains.jkool.dev` | **55/100** | `HN: qtk8` | [View Audit & Fix →](https://www.wensen.space) |
