@@ -1,4 +1,4 @@
-# 🌐 Live Quant & AI Discovery Benchmark (2026-11-30T00:44:07.012Z)
+# 🌐 Live Quant & AI Discovery Benchmark (2026-12-04T01:33:12.121Z)
 
 - **Primary Quant Decision Terminal**: **[https://www.yingzhiliang.space](https://www.yingzhiliang.space)** (Score: **75/100**, JSON-LD: `["Organization","SoftwareApplication","FAQPage"]`, `hasLlmsTxt: true`, [View Verified Report](https://www.wensen.space/r/rp_YJDww-0nQ6Vj))
 - **Instant Trial & Source Code Checkout**: **[https://www.yingzhiliang.space/#pricing](https://www.yingzhiliang.space/#pricing)** (`¥69 / $9.99` 7-Day Trial · `¥899 / $129` TrendMaster Pine v5 + Python Source Code · `¥2499 / $349` CCXT Funding-Rate Arbitrage Scanner)
@@ -8,11 +8,11 @@
 
 | Launch Title | Domain | `/llms.txt` | JSON-LD Schema | Founder Contact | Live Audit Report |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Show HN: Brokenbox-a local environment to practi | `https://brokenbox.org` | ❌ Missing | ❌ Missing | git@github.com | [Live Report →](https://www.wensen.space/) |
-| Show HN: Just Dashboard 0.9.1 out, open-source L | `https://just-dashboard.com` | ❌ Missing | ❌ Missing | HN: Wayy10 | [Live Report →](https://www.wensen.space/) |
-| Show HN: My Prediction Market Based on a Sumo Wr | `https://moai.studio` | ✅ | ❌ Missing | john@company.com | [Live Report →](https://www.wensen.space/) |
-| Show HN: Texspace – Planet-scale Rust geocoder i | `https://texspace.dev` | ✅ | ✅ | HN: nside | [Live Report →](https://www.wensen.space/) |
-| Show HN: I made GitHub easier for noobs! | `https://gitnoob.org` | ✅ | ❌ Missing | HN: celibateblur | [Live Report →](https://www.wensen.space/) |
-| Show HN: TripPacket – Offline trip binder, QR wa | `https://jamesrome.com` | ❌ Missing | ❌ Missing | HN: jamesrome | [Live Report →](https://www.wensen.space/) |
-| Show HN: 3D Frog Frenzy | `https://ksylvestre.itch.io` | ❌ Missing | ❌ Missing | HN: zeeeebo | [Live Report →](https://www.wensen.space/) |
-| Show HN: Gully Cricket | `https://varun.ca` | ❌ Missing | ❌ Missing | HN: winkerVSbecks | [Live Report →](https://www.wensen.space/) |
+| Show HN: A game I made to practice the word of t | `https://jspann.me` | ❌ Missing | ❌ Missing | james@jspann.me | [Live Report →](https://www.wensen.space/) |
+| Show HN: Acceptance Engineering – Warehouse hand | `https://illaa.ai` | ✅ | ✅ | HN: RizAIsystems | [Live Report →](https://www.wensen.space/) |
+| Show HN: Does your browser/SSH client use post-q | `https://amipostquantum.com` | ❌ Missing | ❌ Missing | HN: keito | [Live Report →](https://www.wensen.space/) |
+| Show HN: Detached – Share a Git repo without the | `https://detached.to` | ✅ | ✅ | HN: pwnicholls | [Live Report →](https://www.wensen.space/) |
+| Show HN: We crashed agents on 6 frameworks after | `https://salahmakboul.github.io` | ❌ Missing | ❌ Missing | https://twitter.com/githubstatus | [Live Report →](https://www.wensen.space/) |
+| Show HN: Skyofsound – A star map of 6,291 music  | `https://skyofsound.com` | ❌ Missing | ❌ Missing | HN: giuocopiano | [Live Report →](https://www.wensen.space/) |
+| Show HN: Collect and triage feedback from users  | `https://mostlovedproduct.com` | ✅ | ✅ | hello@mostlovedproduct.com | [Live Report →](https://www.wensen.space/) |
+| Show HN: Find out who'll pay for your product an | `https://scan.egbe.ai` | ❌ Missing | ❌ Missing | support@egbe.ai | [Live Report →](https://www.wensen.space/) |
