@@ -1,4 +1,4 @@
-# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-04T16:18:05.760Z)
+# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-04T17:18:05.802Z)
 
 > **Live Decision Terminal**: **[https://www.yingzhiliang.space](https://www.yingzhiliang.space)**  
 > **Fast-Cash Storefront (Alipay ¥69~¥899 / On-Chain USDT)**: **[https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html](https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html)**
@@ -11,8 +11,8 @@
 ## 2. Hourly Audited Prospects (Direct Outreach Links)
 | Project | Website | AI Citation Score | Contact | Live Shareable Audit Report |
 | :--- | :--- | :--- | :--- | :--- |
-| Show HN: Frontier data from both ends of life | `https://tabula-labs.vercel.app` | **55/100** | `HN: mhamsho` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: Wrap – Mac screen recorder that logs what | `https://thatsawrap.video` | **55/100** | `hello@thatsawrap.video` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: We fed 1 article into 8 AI infographic to | `https://www.summagraph.com` | **55/100** | `support@summagraph.com` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: Clankergram provides push notifications f | `https://clankergram.pixelbrite.site` | **55/100** | `HN: thejazzman` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: Offline calculators for electricians (iOS | `https://renegadecitizen.app` | **55/100** | `mccrazy0@gmail.com` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Find every host that Chrome's P-256 CA di | `https://sslboard.com` | **55/100** | `contact@sslboard.com` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: YourAITimelines: AI and math timelines vs | `https://youraitimelines.com` | **55/100** | `HN: ap11071` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: My little VHS digitization project that t | `https://tapesplit.org` | **55/100** | `HN: installer` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Are we post-quantum? Check your site's TL | `https://arewepostquantum.com` | **55/100** | `HN: matanyall` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Mechy | `https://twitter.com` | **55/100** | `HN: FabianArevalo` | [View Audit & Fix →](https://www.wensen.space) |
