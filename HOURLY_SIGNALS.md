@@ -1,4 +1,4 @@
-# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-04T21:18:05.912Z)
+# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-04T22:18:05.957Z)
 
 > **Live Decision Terminal**: **[https://www.yingzhiliang.space](https://www.yingzhiliang.space)**  
 > **Fast-Cash Storefront (Alipay ¥69~¥899 / On-Chain USDT)**: **[https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html](https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html)**
@@ -11,8 +11,8 @@
 ## 2. Hourly Audited Prospects (Direct Outreach Links)
 | Project | Website | AI Citation Score | Contact | Live Shareable Audit Report |
 | :--- | :--- | :--- | :--- | :--- |
-| Show HN: AtlasPVE UpdatePlan – Offline Proxmox pat | `https://atlaspve.com` | **55/100** | `contact@atlaspve.com` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: Client-side PDF/CSV parser for HVAC suppl | `https://hopscotchbuilt.com` | **55/100** | `chris@hopscotchbuilt.com` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: AI tools that run in browser via WebGPU w | `https://offlaneai.com` | **55/100** | `HN: MykhailoSailor` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: MacBlaze: Edit big cloud files on your Ma | `https://macblaze.space` | **55/100** | `hello@macblaze.space` | [View Audit & Fix →](https://www.wensen.space) |
-| Show HN: Tempera – Piano Tuner | `https://apps.apple.com` | **55/100** | `HN: hgayan_mercury` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Mexos, a map of Mexico with official publ | `https://mexos.app` | **55/100** | `HN: Tmeister` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Tunefuse – snappy Apple music player for  | `https://tunefuse.app` | **55/100** | `hello@tunefuse.app` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Dex by SuperDurable – Lightweight Durable | `https://superdurable.io` | **55/100** | `HN: qlong-seattle` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: Stk, an agent-native web framework with a | `https://stkit.dev` | **55/100** | `HN: level09` | [View Audit & Fix →](https://www.wensen.space) |
+| Show HN: An Interpretability CTF | `https://sarhaangulati.com` | **55/100** | `sarhaangulati737@gmail.com` | [View Audit & Fix →](https://www.wensen.space) |
