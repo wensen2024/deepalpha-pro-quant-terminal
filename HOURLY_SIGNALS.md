@@ -1,4 +1,4 @@
-# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-05T06:18:06.572Z)
+# ⏱️ Hourly Live Multi-Factor Quant Signals & Lead Feed (2026-12-05T07:18:06.601Z)
 
 > **Live Decision Terminal**: **[https://www.yingzhiliang.space](https://www.yingzhiliang.space)**  
 > **Fast-Cash Storefront (Alipay ¥69~¥899 / On-Chain USDT)**: **[https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html](https://wensen2024.github.io/deepalpha-pro-quant-terminal/store.html)**
