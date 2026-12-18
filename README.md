@@ -1,3 +1,10 @@
+
+> 🚀 **72-Hour AI Cash Sprint · Instant Access & Fast-Cash Checkout**
+> - **DeepAlpha Pro AI Quant Terminal**: [https://www.yingzhiliang.space](https://www.yingzhiliang.space) (¥69 / $9.99 7-Day Trial · 20%~30% Affiliate Comm)
+> - **CiteForge AI GEO Scanner**: [https://www.wensen.space](https://www.wensen.space) (Free AI-citability scan · $9 / ¥68 Fix Pack)
+> - **Fast-Cash Storefront**: [https://wensen2024.github.io/store.html](https://wensen2024.github.io/store.html) (Alipay QR / PayPal / Polygon USDC)
+> - **Direct Founder VIP / Private Deployment**: WeChat `121126652` | Email `121126652@qq.com`
+
 # 📈 DeepAlpha Pro — Multi-Market AI Quant Decision Terminal & 5-Factor Signal Engine
 
 [![Live Terminal](https://img.shields.io/badge/Live_Terminal-www.yingzhiliang.space-00F5D4?style=for-the-badge)](https://www.yingzhiliang.space)
